@@ -1,0 +1,60 @@
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Black.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Black.otf") format("opentype"), url("fonts/Helvetica Neue Black.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Black Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Black Italic.otf") format("opentype"), url("fonts/Helvetica Neue Black Italic.woff") format("woff");
+   font-weight: normal;
+   font-style: italic;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Bold.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Bold.otf") format("opentype"), url("fonts/Helvetica Neue Bold.woff") format("woff");
+   font-weight: bold;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Bold Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Bold Italic.otf") format("opentype"), url("fonts/Helvetica Neue Bold Italic.woff") format("woff");
+   font-weight: bold;
+   font-style: italic;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Heavy Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Heavy Italic.otf") format("opentype"), url("fonts/Helvetica Neue Heavy Italic.woff") format("woff");
+   font-weight: normal;
+   font-style: italic;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Light.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Light.otf") format("opentype"), url("fonts/Helvetica Neue Light.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Light Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Light Italic.otf") format("opentype"), url("fonts/Helvetica Neue Light Italic.woff") format("woff");
+   font-weight: normal;
+   font-style: italic;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Medium.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Medium.otf") format("opentype"), url("fonts/Helvetica Neue Medium.woff") format("woff");
+   font-weight: normal;
+   font-style: normal;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Thin Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Thin Italic.otf") format("opentype"), url("fonts/Helvetica Neue Thin Italic.woff") format("woff");
+   font-weight: normal;
+   font-style: italic;
+}
+@font-face {
+   font-family: "Helvetica Neue";
+   src: url("fonts/Helvetica Neue Ultra Light Italic.eot") format("embedded-opentype"), url("fonts/Helvetica Neue Ultra Light Italic.otf") format("opentype"), url("fonts/Helvetica Neue Ultra Light Italic.woff") format("woff");
+   font-weight: normal;
+   font-style: italic;
+}
